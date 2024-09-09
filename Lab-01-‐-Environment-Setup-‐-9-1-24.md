@@ -1,6 +1,6 @@
 Lab 01 - Environment Setup - 9/1/24
 
-Things to remember:
+## Things to remember:
 
 To configure IPv4 go to the Ethernet. Configure. Right click IPv4.
 
