@@ -1,6 +1,6 @@
 Lab 02 - DNS + ADDS Role - 9.8.24
 
-* Important Apps:
+### Important Apps:
 
 Server Manager
 
