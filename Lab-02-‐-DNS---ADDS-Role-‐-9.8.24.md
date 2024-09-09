@@ -17,17 +17,18 @@ _From DNS Manager:_
 
 ``Domain Admins have power over everything within an AD domain, whereas Local Admins have power over everything within a singular installed OS and not within AD. ``
 
-* Adding a DNS Record:
-DNS Manager
+_Adding a DNS Record:_
 
-nydia.local
+* DNS Manager
 
-right click (new host)
+* nydia.local
+
+* right click (new host)
 
 
-* Reverse Lookup Zone:
+_Reverse Lookup Zone:_
 
-DNS Manager
+* DNS Manager
 
-Reverse Lookup Zone right click (new zone)
+* Reverse Lookup Zone right click (new zone)
 
