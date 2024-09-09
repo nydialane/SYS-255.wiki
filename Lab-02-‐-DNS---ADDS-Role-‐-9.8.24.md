@@ -15,7 +15,7 @@ _From DNS Manager:_
 
 * Make sure you promote the server
 
-``Domain Admins have power over everything within an AD domain, whereas Local Admins have power over everything within a singular installed OS and not within AD. 
+``Domain Admins have power over everything within an AD domain, whereas Local Admins have power over everything within a singular installed OS and not within AD. ``
 
 * Adding a DNS Record:
 DNS Manager
