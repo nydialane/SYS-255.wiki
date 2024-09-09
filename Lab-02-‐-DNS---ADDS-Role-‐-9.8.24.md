@@ -1,5 +1,7 @@
 Lab 02 - DNS + ADDS Role - 9.8.24
 
+``Domain Admins have power over everything within an AD domain, whereas Local Admins have power over everything within a singular installed OS and not within AD. ``
+
 ## Important Apps:
 
 Server Manager
@@ -14,8 +16,6 @@ _From DNS Manager:_
 * Click Active Directory Domain Services
 
 * Make sure you promote the server
-
-``Domain Admins have power over everything within an AD domain, whereas Local Admins have power over everything within a singular installed OS and not within AD. ``
 
 _Adding a DNS Record:_
 
