@@ -1,0 +1,1 @@
+This is how I will be preparing for doom AKA the exam AKA a bomb AKA good bye all my hard work so far this semester. 
