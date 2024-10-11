@@ -6,16 +6,21 @@ Lab - Server Core / Remote Admin Tools
 
 * Connect to the new server FS01 from AD02 using RSAT and add File Services.
 
+Check timezone:
 
-### FS01 Requirements:
+`tzutil /g`
 
-**Setting hostname -**
+### FS01 Requirements:shut
+
+Setting hostname -
 
 `netdom renamecomputer %computername% /newname:FS01-nydia`
 
 Restart the computer
 
 `shutdown /r /t 0`
+
+
 
 
 
