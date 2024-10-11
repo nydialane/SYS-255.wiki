@@ -9,7 +9,7 @@ Lab - Server Core / Remote Admin Tools
 
 ### FS01 Requirements:
 
-**Setting hostname - **
+**Setting hostname -**
 
 `netdom renamecomputer %computername% /newname:FS01-nydia`
 
