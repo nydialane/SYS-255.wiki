@@ -10,7 +10,7 @@ Check timezone:
 
 `tzutil /g`
 
-### FS01 Requirements:shut
+### FS01 Requirements:
 
 Setting hostname -
 
