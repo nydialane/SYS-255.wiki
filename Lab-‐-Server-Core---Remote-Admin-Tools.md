@@ -20,6 +20,16 @@ Restart the computer
 
 `shutdown /r /t 0`
 
+### Creating a Group Policy
+
+Goal:
+
+Map the S:\ drive to the \\FS01\Sales share for all users in the the Sales-Users group
+
+
+
+
+
 
 
 
