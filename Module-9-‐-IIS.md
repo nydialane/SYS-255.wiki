@@ -22,7 +22,7 @@ Continue with all the default settings and install.
 
 While downloading, boot up wks because we will be using it to verify IIS was installed successfully. 
 
-_the VMs were being very slow for me :( _
+_the VMs were being very slow for me :(_
 
 
 
