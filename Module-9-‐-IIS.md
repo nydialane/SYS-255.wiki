@@ -20,6 +20,10 @@ Continue with the default settings until you get to the server selection page, c
 
 Continue with all the default settings and install. 
 
+While downloading, boot up wks because we will be using it to verify IIS was installed successfully. 
+
+(the VMs were being very slow for me :( )
+
 
 
 
