@@ -25,6 +25,10 @@ While downloading, boot up wks because we will be using it to verify IIS was ins
 _the VMs were being very slow for me :(_
 
 
+![image](https://github.com/user-attachments/assets/ee92c38e-fa13-474a-a484-4f968d3c93ee)
+
+On wks, search http://<yourip> which should result in the IIS welcome page!
+
 
 
 
