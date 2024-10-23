@@ -7,6 +7,11 @@ silly pre-lab pic:
 
 ***
 
+Disable root login:
+
+vi into /etc/ssh/sshd_config
+ (make sure you're going into sshD_config not ssh_config because I totally didn't do that hahaha :| )
+
 Install httpd:
 
 
