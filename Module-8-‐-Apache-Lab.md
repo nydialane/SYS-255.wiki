@@ -7,22 +7,35 @@ silly pre-lab pic:
 
 ***
 
-Disable root login:
+
+
+### Disable root login:
 
 `vi /etc/ssh/sshd_config`
 
  (make sure you're going into sshD_config not ssh_config because I totally didn't do that hahaha :| )
+
+change the PermitRootLogin to no like so:
+
+![image](https://github.com/user-attachments/assets/7ddea2e1-2222-48a0-9f88-2ab8b3769565)
 
 restart sshd - 
 
 `systemctl restart sshd`
 
 
-Install httpd:
 
+### Install httpd:
 
+update everything!
 
-Setting up web01:
+`dnf update -y`
+
+then install it :)
+
+`dnf install httpd -y`
+
+### Setting up web01:
 
 Begin by entering into the GUI
 
@@ -32,7 +45,12 @@ use the provided information to configure everything, like this:
 
 also don't forget to change the hostname
 
-![image](https://github.com/user-attachments/assets/54dc1104-c41f-49f6-a05a-d027928db5e1)
+![image](https://github.com/user-attachments/assets/75db44bf-323c-4139-bdea-ef9865050b9c)
+
+restart the networking
+
+`systemctl restart NetworkManager.service`
+
 
 
 
