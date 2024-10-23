@@ -7,6 +7,10 @@ silly pre-lab pic:
 
 ***
 
+Install httpd:
+
+
+
 Setting up web01:
 
 Begin by entering into the GUI
@@ -18,6 +22,8 @@ use the provided information to configure everything, like this:
 also don't forget to change the hostname
 
 ![image](https://github.com/user-attachments/assets/54dc1104-c41f-49f6-a05a-d027928db5e1)
+
+
 
 
 
