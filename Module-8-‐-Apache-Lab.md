@@ -13,3 +13,11 @@ Begin by entering into the GUI
 
 `nmtui`
 
+use the provided information to configure everything, like this:
+
+also don't forget to change the hostname
+
+![image](https://github.com/user-attachments/assets/54dc1104-c41f-49f6-a05a-d027928db5e1)
+
+
+
