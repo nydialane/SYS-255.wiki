@@ -1,4 +1,4 @@
-hello people today we are going to be so epic and so cool and set up some stuff on our VMs yayyyyyy
+hello people today we are going to be so epic and so cool and set up some stuff on our web01 VM yayyyyyy
 
 silly pre-lab pic:
 
