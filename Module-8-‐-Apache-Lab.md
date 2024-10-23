@@ -1,0 +1,15 @@
+hello people today we are going to be so epic and so cool and set up some stuff on our VMs yayyyyyy
+
+silly pre-lab pic:
+
+![image](https://github.com/user-attachments/assets/15f30181-a0c7-40a0-a690-24e6db6a00be)
+
+
+***
+
+Setting up web01:
+
+Begin by entering into the GUI
+
+`nmtui`
+
