@@ -94,6 +94,14 @@ check that you have joined
 
 `realm list`
 
+### add sudo user
+
+`useradd nydia`
+
+`passwd nydia`
+
+`usermod -aG wheel nydia`
+
 
 
 
