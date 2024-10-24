@@ -78,17 +78,17 @@ download the packages needed
 
 configure things to the AD DNS server
 
-`sudo nmcli connection modify **ens192** ipv4.dns **10.0.5.6**`
+`sudo nmcli connection modify ens192 ipv4.dns 10.0.5.6`
 
-`sudo nmcli connection down **ens192**; sudo nmcli connection up **ens192**`
+`sudo nmcli connection down ens192; sudo nmcli connection up ens192`
 
 discover your realm/domain
 
-`realm discover **nydia.local**`
+`realm discover nydia.local`
 
 join the domain, you will be prompted to enter your admin password
 
-`sudo realm join **nydia.local** --user=Administrator`
+`sudo realm join nydia.local --user=Administrator`
 
 check that you have joined
 
