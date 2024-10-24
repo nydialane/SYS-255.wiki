@@ -45,9 +45,9 @@ enable the httpd on boot
 
 open the firewall to HTTP traffic
 
-`sudo firewall-cmd --permanent --add-service=http
+`sudo firewall-cmd --permanent --add-service=http`
 
-sudo firewall-cmd --reload`
+`sudo firewall-cmd --reload`
 
 ### Setting up web01:
 
