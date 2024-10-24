@@ -7,7 +7,7 @@ silly pre-lab pic:
 
 ***
 
-
+MAKE SURE YOU CHANGE WEB01 TO YOUR LAN VIA VCENTER 
 
 ### Disable root login:
 
@@ -69,6 +69,8 @@ restart the network
 
 `systemctl restart NetworkManager.service`
 
+
+### joining the AD domain
 
 
 
