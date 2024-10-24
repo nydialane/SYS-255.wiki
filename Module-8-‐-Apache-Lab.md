@@ -7,7 +7,7 @@ silly pre-lab pic:
 
 ***
 
-_**MAKE SURE YOU CHANGE WEB01 TO YOUR LAN VIA VCENTER **_
+_**MAKE SURE YOU CHANGE WEB01 TO YOUR LAN VIA VCENTER**_
 
 ### Disable root login:
 
