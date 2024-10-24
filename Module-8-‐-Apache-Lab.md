@@ -65,9 +65,11 @@ also don't forget to change the hostname
 
 ![image](https://github.com/user-attachments/assets/75db44bf-323c-4139-bdea-ef9865050b9c)
 
-restart the networking
+restart the network
 
 `systemctl restart NetworkManager.service`
+
+
 
 
 
