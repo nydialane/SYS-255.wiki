@@ -49,6 +49,10 @@ open the firewall to HTTP traffic
 
 `firewall-cmd --reload`
 
+make sure httpd is running
+
+`systemctl status httpd`
+
 ### Setting up web01:
 
 Begin by entering into the GUI
