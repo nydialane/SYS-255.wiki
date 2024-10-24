@@ -35,6 +35,19 @@ then install it :)
 
 `dnf install httpd -y`
 
+start httpd
+
+`systemctl start httpd`
+
+enable the httpd on boot 
+
+`systemctl enable httpd`
+
+open the firewall to HTTP traffic
+
+`sudo firewall-cmd --permanent --add-service=http
+sudo firewall-cmd --reload`
+
 ### Setting up web01:
 
 Begin by entering into the GUI
