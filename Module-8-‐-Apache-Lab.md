@@ -53,6 +53,8 @@ make sure httpd is running
 
 `systemctl status httpd`
 
+
+
 ### Setting up web01:
 
 Begin by entering into the GUI
@@ -101,6 +103,15 @@ check that you have joined
 `passwd nydia`
 
 `usermod -aG wheel nydia`
+
+
+### add https to the firewall
+
+`firewall-cmd --permanent --add-service=https`
+
+start the firewall
+
+`firewall-cmd --reload`
 
 
 
